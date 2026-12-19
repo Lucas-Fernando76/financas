@@ -16,7 +16,7 @@
 <body>
 <iframe id="app" title="Finanças da Família"></iframe>
 <script>
-  const URL_APP = 'https://script.google.com/macros/s/AKfycbzo8brXlI8q9zHjlI_RopjRpDV7jLf_uiBCQNq7JQXUutzPjnu1stahEHke7WXCTalK/exec?k=29f00e30-11c1-454f-8b33-5fe2fa34d351';
+  const URL_APP = 'https://script.google.com/macros/s/AKfycbzo8brXlI8q9zHjlI_RopjRpDV7jLf_uiBCQNq7JQXUutzPjnu1stahEHke7WXCTalK/exec';
   const k = new URLSearchParams(location.hash.slice(1)).get('k') || '';
   document.getElementById('app').src = URL_APP + '?k=' + encodeURIComponent(k);
 </script>
